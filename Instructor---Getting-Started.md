@@ -1,2 +1,0 @@
-# Edugator Admin
-test
