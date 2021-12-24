@@ -59,4 +59,27 @@ Then you may save your coding problem.
 After selecting a problem to grade, you must upload a zip file containing all of the student submissions from Canvas. You also must enter an email to which the results will be sent. Once you submit the zip file for grading, a batch job will be run for all of the student submissions and the results will be output to a csv file and then emailed to the email that was provided.
 
 # Managing accounts
-- Todo: Adrian
+
+## Summary
+To facilitate the creation and deletion of accounts of that can use our admin tools, we have a page that allows Administrators with "Professor" privileges (or higher) to see the existing accounts perform any desired changes. 
+
+## Viewing accounts
+To view existing accounts, currently you can click a button labeled "manage accounts" that appears on the Modules Page after logging in. Otherwise, replacing "/modules" with "/accounts" should do it as well.
+
+### Creating accounts
+To create an account, click "Add Admin User" and fill the necessary information. *Professor* accounts should be able to create TA accounts and the *Administrator* account creates other Professors. 
+
+### Modifying accounts
+There are two ways to do changes, one is to use the quick actions and the other one is to use the "edit" form. In the edit form, the account's email, name, and role can be modified. Due to privacy concerns more private information such as phone numbers are not being stored.
+
+#### Administrative Actions
+This is a list of quick actions that can be performed on the account that was selected. The actions include the following:
+1. Change the account's role to TA
+2. Change the account's role to Professor
+3. Delete this account
+
+#### Edit Account Form
+To modify an account, click the account to modify, and then click "edit" on the account information dialog. Perform the desired changes and then click "save".
+
+### Deleting accounts
+Click the account, then use the "Administrative Actions" and select **Delete Account**.
